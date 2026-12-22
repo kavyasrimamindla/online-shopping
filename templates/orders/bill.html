@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block newcss %}
+   <link rel="stylesheet" href="{% static 'css/bill_v1.css' %}">
+{% endblock %}
+{% block main %}
+<div class="bill">
+<table border="2px" cellspacing="0px">
+    <tr><th>product</th><th>quantity</th><th>amount</th></tr>
+{% for item in orderitems %}
+    <tr><td>{{item.product.prdname}}</td><td>{{item.quantity}}</td><td>{{item.amount}}</td></tr>
+{% endfor %}
+<tr><td colspan="2"></td><td>{{total}}</td></tr>
+</table>
+</div>
+{% endblock %}

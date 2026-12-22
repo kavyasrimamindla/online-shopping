@@ -1,0 +1,14 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: orange;
+}
+.dashboard{
+    padding:30px;
+}
+
+header{
+    background-color: aquamarine;
+    color:white;
+    padding: 25px;
+    border-radius: 10px;
+}

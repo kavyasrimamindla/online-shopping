@@ -1,0 +1,23 @@
+
+           *{
+                margin:0px;
+                padding:0px;
+
+            }
+            header{
+                height: 12vh;
+                background-color: blue;
+                color: white;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+            }
+            main .user{
+                margin-top: 20px;
+                margin-right: 4vw;
+                margin-bottom: 30px;
+                text-align: right;
+            }
+        
+

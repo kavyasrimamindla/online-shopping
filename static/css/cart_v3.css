@@ -1,0 +1,49 @@
+.cart {
+    width: 100%;
+    height: auto;
+    position: relative;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.cart .cart-item{
+    width: 20vw;
+    height: 50vh;
+    border: 2px solid red;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 5px;
+    
+}
+.cart .cart-item img{
+    width: 10vw;
+    height:20vh ;
+    object-fit: contain;
+
+}
+.cart .cart-item input[type=text]{
+    width:5vw;
+    height: 8vh;
+    text-align: center;
+    font-size: large;
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+.cart .cart-item .quantity{
+    display: flex;
+    flex-direction: row;
+}
+.cart .cart-item input[type=submit]{
+    width: 4vw;
+    height:8vh;
+    text-align: center;
+    font-size: large;
+    background-color: rgb(255, 0, 4);
+    color: white;
+}

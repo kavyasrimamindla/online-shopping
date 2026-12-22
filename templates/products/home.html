@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block newcss %}
+    <link rel="stylesheet" href="{% static 'css/home_v2.css' %}">
+{% endblock %}
+
+{% block main %}
+<div class="home">
+    {% for prd in products %}
+    <div class="box">
+        <a href="{% url 'detailurl' prd.prdno %}">
+            {% if prd.picture %}
+                <img src="{{prd.picture.url}}" alt="">
+            {% else %}
+                <p>No image available</p>
+            {% endif %}
+        </a>
+        <p>{{prd.prdname}}</p>
+        <p>{{prd.price}}</p>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block newcss %}
+<link rel="stylesheet" href="{% static 'css/cart_v3.css' %}">
+{% endblock %}
+{% block main %}
+<div class="cart-page">
+<div class="cart">
+    {% for item in cartitems %}
+    <div class="cart-item">
+       {% if item.product.picture %}
+          <img src="{{item.product.picture.url}}">
+       {% endif %}
+       <p>{{item.product.prdname}}</p>
+       <p>{{item.product.price}}</p>
+       <div class="quantity">
+       <form action="{% url 'updatecarturl' item.cartitemid %}" method="post">
+            {% csrf_token %}
+       <input type="submit" value="-" name="dec">
+       <input type="text" value="{{item.quantity}}">
+       <input type="submit" value="+" name="inc">
+       </form>
+       </div>
+    </div> 
+    {% endfor %}
+</div>
+<div class="checkout">
+   <form action="{% url 'checkouturl' %}" method="post">
+      {% csrf_token %}
+      <input type="submit" value="CheckOut">
+
+   </form>
+
+</div>
+</div> 
+{% endblock %}

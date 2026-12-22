@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block newcss %}
+<link rel="stylesheet" href="{% static 'css/register_v1.css' %}">
+{% endblock %}
+
+{% block main %}
+<div class="register">
+    <form action="" method="post">
+        {% csrf_token %}
+    {% for field in form %}
+    <p>{{field.label}}</p>
+    {{field}}
+    {% endfor %}
+    <input type="submit" value="Register">
+    </form>
+</div>
+     
+{% endblock %}

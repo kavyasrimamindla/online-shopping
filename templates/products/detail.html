@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block newcss %}
+<link rel="stylesheet" href="{% static 'css/detail_v2.css' %}">
+{% endblock %}
+
+{% block main %}
+<div class="container">
+<div class="prdimage">
+    <img src="{{product.picture.url}}" alt="">
+</div>
+<div class="prddesc">
+    <p>{{product.prdname}}</p><br>
+    <p>{{product.price}}</p><br>
+    <form action="{% url 'addcarturl' product.prdno %}" method="post">
+        {% csrf_token %}
+        <label for="">
+            <button id="dec">-</button>
+            <input type="text" name="qty" value="1" id="qty" name="qty">
+            <button id="inc">+</button><br><br>
+        </label>
+        <input type="submit" value="Add Cart">
+    </form>
+</div>
+</div>
+
+{% endblock %}
+{% block javascript %}
+    <script src="{% static 'js/manageqty.js' %}"></script>
+
+{% endblock %}
