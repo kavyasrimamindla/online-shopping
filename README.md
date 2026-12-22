@@ -68,6 +68,25 @@ shopping carts, place orders and generate bills.
 - Product search and filtering
 - Improved responsive design
 
+
+## Application Screenshots
+
+### Login Page
+![Login](screenshots/login.png)
+
+### Registration Page
+![Registration](screenshots/register.png)
+
+### Products Page
+![Products](screenshots/home.png)
+
+### Shopping Cart
+![Cart](screenshots/cart.png)
+
+### Bill Generation
+![Bill](screenshots/bill.png)
+
+
 ## Author
 Kavyasri Mamindla
 
